@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>SKS Services</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        body { background: #f7faff; color: #212f3d; font-family: Arial, sans-serif; }
+        header { background: #204ba7; color: #fff; text-align: center; padding: 24px 0;}
+        nav { background: #e9f0fb; padding: 12px 0; text-align: center;}
+        nav a { color: #204ba7; padding: 14px 24px; text-decoration: none;}
+        section { margin: 36px auto; max-width: 750px; padding: 24px; background: #fff; border-radius: 8px; box-shadow: 0 4px 16px rgba(32,75,167,0.07);}
+        .service-table { width: 100%; border-collapse: collapse; }
+        .service-table th, .service-table td { border: 1px solid #204ba7; padding: 12px; text-align: left;}
+        .service-table th { background: #e9f0fb;}
+        .apply-form label { display: block; margin: 10px 0 8px;}
+        .apply-form input, .apply-form select { width: 100%; padding: 8px;}
+        .button-primary { background: #204ba7; color: #fff; border: none; padding: 12px 28px; margin-top: 10px; cursor: pointer;}
+        .contact-info { margin: 18px 0;}
+    </style>
+</head>
+<body>
+    <header>
+        <h1>SKS Services</h1>
+        <p>सभी प्रकार के लोन के लिए हमसे संपर्क करें</p>
+    </header>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#apply">Apply Online</a>
+        <a href="#contact">Contact</a>
+    </nav>
+    <section id="home">
+        <h2>Welcome to SKS Services</h2>
+        <p>Your trusted partner for all types of loans, located near Malwa Hospital, Mandesar.</p>
+    </section>
+    <section id="services">
+        <h2>Our Services</h2>
+        <table class="service-table">
+            <tr><th>Loan Type</th><th>Interest Rate</th></tr>
+            <tr><td>Personal Loan</td><td>10%</td></tr>
+            <tr><td>Business Loan</td><td>10%</td></tr>
+            <tr><td>Home Loan</td><td>6.5%</td></tr>
+            <tr><td>Mortgage Loan</td><td>7%</td></tr>
+            <tr><td>Tehsil/Patwari Loan</td><td>9.5%</td></tr>
+            <tr><td>Four Wheeler Loan</td><td>7%</td></tr>
+            <tr><td>JCB Loan</td><td>7%</td></tr>
+            <tr><td>Tractor Loan</td><td>8%</td></tr>
+            <tr><td>KCC Loan</td><td>9%</td></tr>
+        </table>
+    </section>
+    <section id="apply">
+        <h2>Apply for a Loan</h2>
+        <form id="applyForm">
+            <label for="name">Name</label>
+            <input type="text" id="name" placeholder="Your Name" required />
+            
+            <label for="contact">Contact Number</label>
+            <input type="tel" id="contact" placeholder="Contact Number" required />
+            
+            <label for="loan-type">Loan Type</label>
+            <select id="loan-type" required>
+              <option>Personal Loan</option>
+              <option>Business Loan</option>
+              <option>Home Loan</option>
+              <option>Mortgage Loan</option>
+              <option>Tehsil/Patwari Loan</option>
+              <option>Four Wheeler Loan</option>
+              <option>JCB Loan</option>
+              <option>Tractor Loan</option>
+              <option>KCC Loan</option>
+            </select>
+            
+            <label for="amount">Amount</label>
+            <input type="number" id="amount" placeholder="Loan Amount" required />
+            
+            <button type="submit">Send to WhatsApp</button>
+          </form>
+          
+          <script>
+            document.getElementById('applyForm').addEventListener('submit', function(e) {
+              e.preventDefault();
+          
+              const whatsappNumber = '917470565142'; // Replace with your WhatsApp number (international format without '+')
+              const name = encodeURIComponent(document.getElementById('name').value);
+              const contact = encodeURIComponent(document.getElementById('contact').value);
+              const loanType = encodeURIComponent(document.getElementById('loan-type').value);
+              const amount = encodeURIComponent(document.getElementById('amount').value);
+          
+              const whatsappMessage = 
+                `Loan Application from SKS Services:\n\nName: ${name}\nContact: ${contact}\nLoan Type: ${loanType}\nAmount: ₹${amount}`;
+          
+              const whatsappURL = `https://wa.me/${whatsappNumber}?text=${whatsappMessage}`;
+          
+              window.open(whatsappURL, '_blank');
+            });
+          </script>
+          
+    </section>
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <div class="contact-info">
+            <p><strong>Mobile:</strong> 9893924194, 9301911049</p>
+            <p><strong>Phone:</strong> 07422-359906</p>
+            <p><strong>Address:</strong> श्री कोल्ड चौक, मालवा हॉस्पिटल के पास, मंदसौर</p>
+        </div>
+        
+        <!-- WhatsApp Icon -->
+<a href="https://wa.me/9301911049" target="_blank" title="WhatsApp">
+    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="#204ba7" viewBox="0 0 16 16">
+      <path d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232"/>
+    </svg>
+  </a>
+  
+  <!-- Instagram Icon -->
+  <a href="https://instagram.com/sks.finance.services" target="_blank" title="Instagram">
+    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="#204ba7" viewBox="0 0 24 24">
+      <path d="M12 2.163C6.514 2.163 2 6.677 2 12.163c0 5.14 4.214 9.354 9.354 9.354 5.514 0 10.014-4.5 10.014-10.014 0-4.94-3.68-9.021-8.413-9.354zm0 17.634a7.262 7.262 0 1 1 0-14.524 7.262 7.262 0 0 1 0 14.524zm6.144-11.97a1.696 1.696 0 1 1-3.393 0 1.696 1.696 0 0 1 3.393 0zM12 7.531a4.609 4.609 0 1 0 0 9.218 4.609 4.609 0 0 0 0-9.218zm0 7.609a2.999 2.999 0 1 1 0-5.997 2.999 2.999 0 0 1 0 5.997z"/>
+    </svg>
+  </a>
+  
+    </section>
+    
+</body>
+</html>
